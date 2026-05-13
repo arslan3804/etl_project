@@ -1,0 +1,7 @@
+requests
+python-dotenv
+kafka-python
+psycopg2-binary
+cryptography
+pytest
+pyspark
